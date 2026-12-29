@@ -1,0 +1,39 @@
+#root {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+  text-align: center;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fffaf5;
+  color: #333;
+}
+
+h1 {
+  color: #7c3aed;
+}
+
+h2 {
+  color: #db2777;
+}
+
+nav {
+  margin: 20px;
+}
+
+nav a {
+  color: #7c3aed;
+  text-decoration: none;
+  margin: 8px;
+}
+
+.api-status {
+  display: inline-block;
+  background-color: #dcfce7;
+  color: #15803d;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+}
